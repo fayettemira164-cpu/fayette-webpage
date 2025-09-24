@@ -1,0 +1,32 @@
+h1 {
+	color: maroon;
+	text-align: center;
+}
+
+h5{
+	text-align: center;
+}
+
+body {
+	background-color: pink;
+}
+
+div {
+	display: flex;
+	background-color: #FFCCFF;
+	width: 1000px
+	margin: 0 auto;
+	padding: 20px;
+	border-radius:12px;
+	font-family:"abadi",arial,sans-serif
+}
+
+button {
+	display :block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: pink;
+	cursor: pointer;
+}
+
